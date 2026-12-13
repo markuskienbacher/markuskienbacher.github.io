@@ -30,7 +30,8 @@ hugo server
 ```
 
 browser öffnen
-http://localhost:1313
+
+
 
 
 ## zum onlineschalte auf der website

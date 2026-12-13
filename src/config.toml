@@ -155,27 +155,27 @@ unsafe= true
     weight            = 4
   
   [[menu.main]]
-    name              = "Vortraege & Workshops"
+    name              = "Vorträge"
     identifier        = "vortraegeworkshops"
     url               = "/vortraegeworkshops/"
     pre               = "<i class='far '></i>"
     weight            = 5
 
  [[menu.main]]
-    name              = "Betriebliche Gesundheitsvorsorge"
+    name              = "Betriebe"
     identifier        = "betriebliche gesundheistvorsorge"
     url               = "/betriebliche gesundheitsvorsorge/"
     pre               = "<i class='far '></i>"
     weight            = 6
   [[menu.main]]
-    name              = "Trainingsberatung"
+    name              = "Training"
     identifier        = "trainingsberatung"
     url               = "/trainingsberatung/"
     pre               = "<i class='far '></i>"
     weight            = 7
 
   [[menu.main]]
-    name              = "therapeutisches Yoga"
+    name              = "Yoga"
     identifier        = "therapeutischesyoga"
     url               = "/therapeutischesyoga/"
     pre               = "<i class='far '></i>"
